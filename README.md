@@ -4,7 +4,6 @@
 
 ## 專案預覽
 
-- [專案入口](https://pandalordotl.github.io/front-end-practise/)
 - [台灣經濟發展史](https://pandalordotl.github.io/front-end-practise/taiwan-economic-history/)
 - [夏威夷旅遊租借服務](https://pandalordotl.github.io/front-end-practise/hawaii-project/)
 
@@ -12,7 +11,6 @@
 
 - `taiwan-economic-history/`：台灣經濟發展史網站、圖片素材與 twicon 圖示字型。
 - `hawaii-project/`：夏威夷旅遊租借服務網站及其素材。
-- 根目錄 `index.html`：兩個練習作品的入口頁。
 
 ## 專案內容與練習技巧
 
