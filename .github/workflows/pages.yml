@@ -27,7 +27,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir _site
-          cp -R *.html *.css *.jpg *.png *.svg twicon hawaii-project _site/
+          cp -R index.html taiwan-economic-history hawaii-project _site/
           rm -f _site/hawaii-project/Pictures/81976033_2769606163078465_6680415702978920448_o.jpg
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
